@@ -34,3 +34,7 @@
 
 - **صورة Asude:** ضع الصورة في `images/asude.jpg`، ثم في `team.html` غيّر `placeholder.svg` بجانب اسمها إلى `asude.jpg`.
 - **بحث جديد:** انسخ عنصر `<li>` كاملاً في `publications.html` وعدّل نصه. خاصية `data-topics` تحدد الفلتر: `voice` أو `swallowing` أو `speech`.
+
+## قبل النشر الرسمي
+
+الموقع مسودة ومخفي عن محركات البحث. عند النشر احذف سطر `<meta name="robots" content="noindex, nofollow">` من كل صفحات HTML.
