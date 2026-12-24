@@ -58,7 +58,7 @@
       const open = (rest * born01 + (1.75 - rest) * ease(clamp(gone * 1.25))) * h / 2;
       const phone = w < 700, cy = h * (+canvas.dataset.y || .5), n = phone ? 34 : 54;
       const reach = w * (hero ? (phone ? .86 : .56) : .5), step = phone ? 7 : 9;
-      const sing = still ? .35 : (1 - born01) * 1.5 + .3 + energy;
+      const sing = still ? .35 : (1 - born01) * 1.5 + .3 + energy + (window.introSpeak || 0);
       energy *= .955;
       const edge = (x, up) => {
         const u = (x - w / 2) / reach, k = Math.max(0, 1 - u * u);
@@ -93,7 +93,7 @@
         }
       }
       c.globalAlpha = 1;
-      if (hero) hero.style.setProperty('--say', still ? 1 : clamp((t - born - .95) / 1) * (1 - clamp(gone * 2.4)));
+      if (hero) hero.style.setProperty('--say', still ? 1 : window.introOn ? 0 : clamp((t - Math.max(born + .95, window.introEnd || 0)) / .9) * (1 - clamp(gone * 2.4)));
     });
     if (hero && still) addEventListener('scroll', redraw, { passive: true });
   }
