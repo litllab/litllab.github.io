@@ -18,16 +18,16 @@
 
 ## النشر على GitHub Pages
 
-1. أنشئ repository عام باسم `little-lab` وارفع كل الملفات إلى فرع `main`.
+1. أنشئ repository عام باسم `litllab.github.io` وارفع كل الملفات إلى فرع `main`.
 2. من Settings ثم Pages اختر: Deploy from a branch، ثم `main` و`/ (root)`.
-3. بعد دقائق يظهر الموقع على `https://USERNAME.github.io/little-lab/`.
+3. بعد دقائق يظهر الموقع على `https://litllab.github.io/`.
 
 ## ربط little-lab.com
 
 1. من Settings ثم Pages اكتب `little-lab.com` في خانة Custom domain واحفظ.
 2. عند شركة الدومين أضف سجلات DNS:
    - أربعة سجلات `A` للاسم `@`: `185.199.108.153` و`185.199.109.153` و`185.199.110.153` و`185.199.111.153`
-   - سجل `CNAME` للاسم `www` بقيمة `USERNAME.github.io`
+   - سجل `CNAME` للاسم `www` بقيمة `litllab.github.io`
 3. بعد أن يتحقق GitHub من الدومين فعّل Enforce HTTPS.
 
 ## تعديلات شائعة
